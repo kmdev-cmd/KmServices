@@ -1,28 +1,24 @@
 # KmServices
 
-Landing page para apresentar serviços de criação de sites para pequenos negócios.
-
-## Sobre
-
-O **KmServices** é um site simples e moderno feito para divulgar serviços de desenvolvimento web. A página mostra os tipos de sites oferecidos, exemplos visuais, preços iniciais e um botão de contato direto via WhatsApp.
+Landing page estatica para divulgar servicos de criacao de sites para pequenos negocios, com apresentacao dos tipos de site oferecidos, precos iniciais e contato direto via WhatsApp.
 
 ## Funcionalidades
 
-* Layout moderno e responsivo
-* Cards com tipos de sites
-* Previews visuais de cada formato
-* Modal de preços
-* Exemplos de projetos
-* Contato rápido via WhatsApp
-* Mascote animado em CSS
+- Layout moderno e responsivo.
+- Cards apresentando os tipos de sites (landing page, institucional, portfolio, blog, loja virtual, entre outros).
+- Secao de precos iniciais com modal informativo.
+- Contato direto via WhatsApp.
+- Mascote animado em CSS.
+- Efeitos de parallax, cursor customizado e revelacao ao rolar.
 
-## Tecnologias
+## Como usar
 
-* HTML5
-* CSS3
-* JavaScript
+Site estatico em HTML, CSS e JavaScript puro. Abra o arquivo `index.html` no navegador ou sirva a pasta com qualquer servidor estatico:
 
-## Autor
+```bash
+python -m http.server
+```
 
-KmDev
-https://github.com/klcombr
+## Licenca
+
+MIT
