@@ -25,4 +25,4 @@ O **KmServices** é um site simples e moderno feito para divulgar serviços de d
 ## Autor
 
 KmDev
-https://github.com/kmdev-cmd
+https://github.com/klcombr
